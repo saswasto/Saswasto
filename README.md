@@ -1,5 +1,3 @@
-
-
 \<h1 align="center">Hi 👋, I'm Saswasto Basak\</h1>
 \<h3 align="center">A passionate Frontend Developer and Python Developer\</h3>
 
